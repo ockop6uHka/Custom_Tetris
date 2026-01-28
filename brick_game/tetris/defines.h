@@ -1,0 +1,21 @@
+#ifndef DEFINES_H
+#define DEFINES_H
+
+#define FIELD_WIDTH 10
+#define FIELD_HEIGHT 20
+#define STATE_COUNT 8
+#define MAX_LEVEL 10
+#define SCORE_LEVEL_UP 600
+
+typedef enum {
+  STATE_START,
+  STATE_SPAWN,
+  STATE_MOVING,
+  STATE_SHIFTING,
+  STATE_ATTACHING,
+  STATE_PAUSE,
+  STATE_GAMEOVER,
+  STATE_EXIT
+} GameState_t;
+
+#endif
